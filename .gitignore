@@ -1,0 +1,17 @@
+# LTspice / ModelSim Simulation Artifacts
+*.raw
+*.log
+*.pwl
+*.bin
+*.txt
+
+# Keep specific input files
+!LTspice/binary.bin
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Pipeline generated directories
+pipeline_work/
+hardware_compressor-main/work/
